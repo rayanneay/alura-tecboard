@@ -1,0 +1,38 @@
+.event-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 64px;
+  width: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: sans-serif;
+}
+.event-list__item {
+  background-color: #212121;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.event-list__item div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.event-list__item span {
+  color: #b5b5b5;
+  font-size: 14px;
+}
+.event-list__actions {
+  display: flex;
+  gap: 8px;
+}
+.event-list__empty {
+  text-align: center;
+  font-family: sans-serif;
+  margin-bottom: 64px;
+}
