@@ -21,4 +21,7 @@ section img {
   border-radius: 16px;
   width: 384px;
   margin: 64px auto;
+}.status {
+  text-align: center;
+  font-family: sans-serif;
 }

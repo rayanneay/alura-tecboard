@@ -12,3 +12,13 @@
     cursor: pointer;
     opacity: 0.8;
 }
+/* Variações do botão (usadas na lista de eventos) */
+.button--secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #4a4949;
+}
+.button--danger {
+    background-color: #e5484d;
+    color: #ffffff;
+}

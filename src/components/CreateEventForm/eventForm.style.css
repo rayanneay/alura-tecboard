@@ -13,4 +13,13 @@
 .actions{
   margin-top: 32px;
   text-align: center;
+}.actions{
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+.form-error{
+  color: #ff8a8d;
+  margin-top: 16px;
+  font-family: sans-serif;
 }

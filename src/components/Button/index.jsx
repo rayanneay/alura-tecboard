@@ -1,5 +1,12 @@
 import "./button.style.css";
 
-export function Button({ children }) {
-  return <button className="button">{children}</button>;
+// Botão reutilizável. O "...props" repassa tudo que vier (type, onClick,
+// disabled...) para o <button> de verdade. Por padrão ele é "submit",
+// que é o comportamento normal de um botão dentro de <form>.
+export function Button({ children, variant = "primary", ...props }) {
+  return (
+    <button className={`button button--${variant}`} {...props}>
+      {children}
+    </button>
+  );
 }
